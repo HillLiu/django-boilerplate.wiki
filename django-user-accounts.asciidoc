@@ -1,3 +1,9 @@
 :toc:
 :toc-placement!:
 toc::[]
+
+== Package Url
+https://django-user-accounts.readthedocs.io/en/latest/
+
+== ithome
+https://ithelp.ithome.com.tw/articles/10206355
