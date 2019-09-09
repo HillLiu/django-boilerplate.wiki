@@ -6,7 +6,7 @@ Welcome to the django-boilerplate wiki!
 
 == Debug in dokku
 ```
-.heroku/python/bin/python manage.py shell
+cd /app && .heroku/python/bin/python manage.py shell
 ```
 
 === List settings
