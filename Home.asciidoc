@@ -8,3 +8,11 @@ Welcome to the django-boilerplate wiki!
 ```
 .heroku/python/bin/python manage.py shell
 ```
+### List sessions
+https://stackoverflow.com/questions/6369697/how-do-i-print-out-the-contents-of-my-settings-in-a-django-shell
+```
+from django.conf import settings
+dir(settings)
+
+settings.name
+```
