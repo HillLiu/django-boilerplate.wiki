@@ -5,4 +5,6 @@ toc::[]
 Welcome to the django-boilerplate wiki!
 
 ## Debug in dokku
+```
 .heroku/python/bin/python manage.py shell
+```
