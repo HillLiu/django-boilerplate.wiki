@@ -1,0 +1,1 @@
+https://github.com/HillLiu/django-pandas-alpine
