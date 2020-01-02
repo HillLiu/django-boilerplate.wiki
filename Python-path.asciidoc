@@ -3,7 +3,13 @@
 toc::[]
 
 == Docker
+----
+cd /code && /root/site/bin/python manage.py shell
+----
 
 == Heroku
+----
+cd /app && .heroku/python/bin/python manage.py shell
+----
 
 == venv
