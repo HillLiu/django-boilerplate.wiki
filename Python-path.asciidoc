@@ -2,6 +2,8 @@
 :toc-placement!:
 toc::[]
 
+* https://tutorial.djangogirls.org/en/django_orm/
+
 == Docker
 ----
 cd /code && /root/site/bin/python manage.py shell
