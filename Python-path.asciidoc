@@ -23,7 +23,10 @@ python manage.py createsuperuser
 
 == ORM
 * https://tutorial.djangogirls.org/en/django_orm/
-* https://stackoverflow.com/questions/3106295/django-get-list-of-model-fields
-* https://stackoverflow.com/questions/1125107/django-how-can-i-find-a-list-of-models-that-the-orm-knows
+
+* list fields
+** https://stackoverflow.com/questions/3106295/django-get-list-of-model-fields
+* list models
+** https://stackoverflow.com/questions/1125107/django-how-can-i-find-a-list-of-models-that-the-orm-knows
 * Django doc
 ** https://docs.djangoproject.com/en/3.1/ref/models/expressions/
