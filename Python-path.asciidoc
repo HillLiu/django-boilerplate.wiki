@@ -30,3 +30,5 @@ python manage.py createsuperuser
 ** https://stackoverflow.com/questions/1125107/django-how-can-i-find-a-list-of-models-that-the-orm-knows
 * Django doc
 ** https://docs.djangoproject.com/en/3.1/ref/models/expressions/
+* array remove null for arrayagg
+** https://stackoverflow.com/questions/55098215/exclude-null-values-from-djangos-arrayagg
