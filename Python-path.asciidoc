@@ -14,7 +14,6 @@ cd /app && .heroku/python/bin/python manage.py shell
 ----
 
 == venv
----
+----
 venv/bin/python3
----
-
+----
