@@ -4,6 +4,9 @@ toc::[]
 
 Welcome to the django-boilerplate wiki!
 
+== python paths
+https://github.com/HillLiu/django-boilerplate/wiki/Python-path
+
 == Debug in dokku
 ```
 cd /app && .heroku/python/bin/python manage.py shell
