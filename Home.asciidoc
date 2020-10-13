@@ -8,8 +8,11 @@ Welcome to the django-boilerplate wiki!
 ```
 cd /app && .heroku/python/bin/python manage.py shell
 ```
+
 === migrate in dokku
+```
 cd /app && ENV=int .heroku/python/bin/python manage.py migrate
+```
 
 == List settings
 https://stackoverflow.com/questions/6369697/how-do-i-print-out-the-contents-of-my-settings-in-a-django-shell
