@@ -25,6 +25,7 @@ dir(settings)
 
 settings.name
 ```
+
 == Create super user
 python manage.py createsuperuser
 
