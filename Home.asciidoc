@@ -18,7 +18,8 @@ cd /app && ENV=int .heroku/python/bin/python manage.py migrate
 ```
 
 == Uvicorn
-https://www.valentinog.com/blog/uvicorn-django/
+* https://www.valentinog.com/blog/uvicorn-django/
+* https://testdriven.io/blog/django-async-views/
 
 == List settings
 https://stackoverflow.com/questions/6369697/how-do-i-print-out-the-contents-of-my-settings-in-a-django-shell
