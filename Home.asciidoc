@@ -33,6 +33,9 @@ settings.name
 == Create super user
 python manage.py createsuperuser
 
+== Celery
+* https://github.com/sibtc/django-celery-example
+
 == ORM
 * https://tutorial.djangogirls.org/en/django_orm/
 
