@@ -3,3 +3,27 @@
 toc::[]
 
 = Django migrate
+
+== Migrate with different db
+* https://docs.djangoproject.com/en/3.2/topics/db/multi-db/#synchronizing-your-databases
+```
+DATABASES = {
+    'default': {},
+    'users': {
+        'NAME': 'user_data',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'mysql_user',
+        'PASSWORD': 'superS3cret'
+    },
+    'customers': {
+        'NAME': 'customer_data',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'mysql_cust',
+        'PASSWORD': 'veryPriv@ate'
+    }
+}
+```
+
+```
+./manage.py migrate --database=users
+```
