@@ -27,3 +27,6 @@ DATABASES = {
 ```
 ./manage.py migrate --database=users
 ```
+
+== Migrate guide
+https://web.archive.org/web/20220525080151/https://realpython.com/django-migrations-a-primer/
