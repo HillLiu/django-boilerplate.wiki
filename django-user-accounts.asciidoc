@@ -7,3 +7,6 @@ https://django-user-accounts.readthedocs.io/en/latest/
 
 == ithome
 https://ithelp.ithome.com.tw/articles/10206355
+
+== Create super user
+python manage.py createsuperuser
