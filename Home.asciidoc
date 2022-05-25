@@ -31,8 +31,7 @@ settings.name
 ```
 
 == Create super user
-python manage.py createsuperuser
-<<django-user-accounts>>
+* https://github.com/HillLiu/django-boilerplate/wiki/django-user-accounts
 
 
 == Celery
