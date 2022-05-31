@@ -1,1 +1,1 @@
-https://github.com/HillLiu/django-pandas-alpine
+https://github.com/HillLiu/docker-django-slim
