@@ -17,7 +17,10 @@ cd /app && .heroku/python/bin/python manage.py shell
 cd /app && ENV=int .heroku/python/bin/python manage.py migrate
 ```
 
-== Uvicorn
+== WSGI vs ASGI vs RSGI
+=== RSGI
+* https://github.com/emmett-framework/granian/blob/master/docs/spec/RSGI.md
+=== Uvicorn
 * https://www.valentinog.com/blog/uvicorn-django/
 * https://testdriven.io/blog/django-async-views/
 
